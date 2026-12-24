@@ -5,4 +5,4 @@
 
 ## Credits
 
-Second Memory, Second Brain Edition 11. Built and released by HUMANarsonist with Gintoki504 as co-author.
+Second Memory, Universal Memory Edition 12. Built and released by HUMANarsonist with Gintoki504 as co-author.

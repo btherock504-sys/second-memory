@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Second Memory — Universal Memory Edition 12</title>
+  <meta name="description" content="Second Memory, Universal Memory Edition 12: a Windows 64-bit portable second-brain desktop app.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <style>
+    :root {
+      --bg: #0f0b1a;
+      --bg2: #1a1330;
+      --card: #221a3d;
+      --text: #ece8f8;
+      --muted: #b9b0d6;
+      --accent: #9b7bff;
+      --accent2: #c4a8ff;
+      --border: #3a2f63;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: radial-gradient(1200px 600px at 50% -10%, #2c1f55 0%, var(--bg) 60%) no-repeat, var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+      line-height: 1.6;
+    }
+    main {
+      width: 100%;
+      max-width: 680px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    .logo {
+      width: 112px;
+      height: 112px;
+      display: block;
+      margin: 0 auto 16px;
+      border-radius: 24px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 2.1rem;
+      letter-spacing: 0.2px;
+    }
+    .tag {
+      margin: 0 0 22px;
+      color: var(--accent2);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    p {
+      margin: 0 0 26px;
+      color: var(--muted);
+      text-align: left;
+      font-size: 1.02rem;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      max-width: 360px;
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+    }
+    .btn:focus-visible { outline: 2px solid var(--accent2); outline-offset: 3px; }
+    .btn-primary {
+      background: linear-gradient(135deg, #7c5cff, #a77bff);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(124, 92, 255, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-1px); background: linear-gradient(135deg, #8a6bff, #b58fff); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent2); }
+    .note {
+      margin: 22px 0 0;
+      font-size: 0.85rem;
+      color: #9088ad;
+      text-align: center;
+    }
+    footer {
+      margin-top: 18px;
+      font-size: 0.82rem;
+      color: #7f779b;
+      text-align: center;
+    }
+    @media (max-width: 480px) {
+      main { padding: 28px 20px; }
+      h1 { font-size: 1.7rem; }
+      .logo { width: 88px; height: 88px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="logo.png" alt="Second Memory logo: purple digital brain">
+    <h1>Second Memory</h1>
+    <p class="tag">Universal Memory Edition 12</p>
+    <p>
+      Second Memory is a Windows 64-bit portable second-brain app. It has notes, graph, Ask AI,
+      canvas, database, calendar, tasks, attachments, vault switching, backups and revision history.
+      Edition 12 adds Browser Companion and whole-vault search in Ask AI, so you can search your
+      vault from the browser and copy reviewed context to any AI website.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/btherock504-sys/second-memory/releases/download/v12/SecondMemory_Universal_Memory_Edition_12.zip">Download for Windows (ZIP)</a>
+      <a class="btn btn-secondary" href="https://github.com/btherock504-sys/second-memory">View source on GitHub</a>
+    </div>
+    <p class="note">Unzip the archive and run SecondMemory.exe. The app is unsigned, so Windows may show a SmartScreen warning.</p>
+  </main>
+  <footer>Second Memory &middot; Universal Memory Edition 12 &middot; by HumanArsonist</footer>
+</body>
+</html>
