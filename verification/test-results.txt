@@ -1,0 +1,164 @@
+=== RUN   TestAIProtocols
+=== RUN   TestAIProtocols/OpenAI
+=== RUN   TestAIProtocols/Anthropic_Claude
+=== RUN   TestAIProtocols/Google_Gemini
+--- PASS: TestAIProtocols (0.01s)
+    --- PASS: TestAIProtocols/OpenAI (0.00s)
+    --- PASS: TestAIProtocols/Anthropic_Claude (0.00s)
+    --- PASS: TestAIProtocols/Google_Gemini (0.00s)
+=== RUN   TestAIRejectInsecureEndpoints
+--- PASS: TestAIRejectInsecureEndpoints (0.00s)
+=== RUN   TestAIStatusSanitized
+--- PASS: TestAIStatusSanitized (0.00s)
+=== RUN   TestAIRejectRedirect
+--- PASS: TestAIRejectRedirect (0.00s)
+=== RUN   TestAICancel
+--- PASS: TestAICancel (0.00s)
+=== RUN   TestAITimeout
+--- PASS: TestAITimeout (0.05s)
+=== RUN   TestAIContextBounded
+--- PASS: TestAIContextBounded (0.00s)
+=== RUN   TestAIEmptyAndTruncated
+--- PASS: TestAIEmptyAndTruncated (0.00s)
+=== RUN   TestAdaptiveWorkspace
+--- PASS: TestAdaptiveWorkspace (0.00s)
+=== RUN   TestDashboardColumns
+--- PASS: TestDashboardColumns (0.00s)
+=== RUN   TestQuickCapturePreservesExistingNotes
+--- PASS: TestQuickCapturePreservesExistingNotes (0.00s)
+=== RUN   TestQuickTaskFlatVault
+--- PASS: TestQuickTaskFlatVault (0.00s)
+=== RUN   TestQuickCaptureInvalidAndUnsafe
+--- PASS: TestQuickCaptureInvalidAndUnsafe (0.00s)
+=== RUN   TestRecentActualModifiedTime
+--- PASS: TestRecentActualModifiedTime (0.01s)
+=== RUN   TestReviewFiltersResolvedLinks
+--- PASS: TestReviewFiltersResolvedLinks (0.00s)
+=== RUN   TestAIPassageFindsLateRelevantText
+--- PASS: TestAIPassageFindsLateRelevantText (0.00s)
+=== RUN   TestCaptureReviewRoundTrip
+--- PASS: TestCaptureReviewRoundTrip (0.00s)
+=== RUN   TestCollectTasks
+--- PASS: TestCollectTasks (0.00s)
+=== RUN   TestToggleTask
+--- PASS: TestToggleTask (0.00s)
+=== RUN   TestTaskPersistence
+--- PASS: TestTaskPersistence (0.00s)
+=== RUN   TestCalendar
+--- PASS: TestCalendar (0.00s)
+=== RUN   TestModuleTemplates
+--- PASS: TestModuleTemplates (0.00s)
+=== RUN   TestSearchContext
+--- PASS: TestSearchContext (0.00s)
+=== RUN   TestMixedLineEndings
+--- PASS: TestMixedLineEndings (0.00s)
+=== RUN   TestGraphNearbyDepthAndFilters
+--- PASS: TestGraphNearbyDepthAndFilters (0.00s)
+=== RUN   TestGraphInlineTagsAndColorGroups
+--- PASS: TestGraphInlineTagsAndColorGroups (0.00s)
+=== RUN   TestGraphOptionsValidation
+--- PASS: TestGraphOptionsValidation (0.00s)
+=== RUN   TestGraphDeduplicatesEdgesAndDegrees
+--- PASS: TestGraphDeduplicatesEdgesAndDegrees (0.00s)
+=== RUN   TestGraphForceLayoutIsDeterministicAndFinite
+--- PASS: TestGraphForceLayoutIsDeterministicAndFinite (0.07s)
+=== RUN   TestGraphPinnedNodesAndPreviousPositions
+--- PASS: TestGraphPinnedNodesAndPreviousPositions (0.00s)
+=== RUN   TestGraphLargeDisconnectedAndCoincidentNodes
+--- PASS: TestGraphLargeDisconnectedAndCoincidentNodes (0.03s)
+=== RUN   TestGraphMainViewFitsDesktopWidths
+--- PASS: TestGraphMainViewFitsDesktopWidths (0.00s)
+=== RUN   TestKnowledgeResolverPathsAndAmbiguity
+--- PASS: TestKnowledgeResolverPathsAndAmbiguity (0.00s)
+=== RUN   TestKnowledgeReferencesExcludeCodeAndExternalURLs
+--- PASS: TestKnowledgeReferencesExcludeCodeAndExternalURLs (0.00s)
+=== RUN   TestKnowledgeLinksSupportWikisAndMarkdown
+--- PASS: TestKnowledgeLinksSupportWikisAndMarkdown (0.00s)
+=== RUN   TestKnowledgeReferenceOffsetsUseUTF16
+--- PASS: TestKnowledgeReferenceOffsetsUseUTF16 (0.00s)
+=== RUN   TestKnowledgeNestedNotePaths
+--- PASS: TestKnowledgeNestedNotePaths (0.00s)
+=== RUN   TestKnowledgeFolderCreationAndSaving
+--- PASS: TestKnowledgeFolderCreationAndSaving (0.01s)
+=== RUN   TestKnowledgeFolderRejectsSymlink
+--- PASS: TestKnowledgeFolderRejectsSymlink (0.00s)
+=== RUN   TestKnowledgeExplorerHierarchyAndSearch
+--- PASS: TestKnowledgeExplorerHierarchyAndSearch (0.00s)
+=== RUN   TestSimpleDefaultPreferences
+--- PASS: TestSimpleDefaultPreferences (0.00s)
+=== RUN   TestSimpleMigrationPreservesExistingSettings
+--- PASS: TestSimpleMigrationPreservesExistingSettings (0.00s)
+=== RUN   TestSimplePreferencesRoundTrip
+--- PASS: TestSimplePreferencesRoundTrip (0.01s)
+=== RUN   TestSimpleWorkspaceKeepsWritingSpace
+--- PASS: TestSimpleWorkspaceKeepsWritingSpace (0.00s)
+=== RUN   TestSimpleHomeSections
+--- PASS: TestSimpleHomeSections (0.00s)
+=== RUN   TestSimpleHomeCardColumns
+--- PASS: TestSimpleHomeCardColumns (0.00s)
+=== RUN   TestSimpleAIProfileNames
+--- PASS: TestSimpleAIProfileNames (0.00s)
+=== RUN   TestSimpleAIAdvancedOptions
+--- PASS: TestSimpleAIAdvancedOptions (0.00s)
+=== RUN   TestSimpleAIFormHasNoVerticalOverlap
+--- PASS: TestSimpleAIFormHasNoVerticalOverlap (0.00s)
+=== RUN   TestSimpleAIReviewAndSendStates
+--- PASS: TestSimpleAIReviewAndSendStates (0.00s)
+=== RUN   TestOpenObsidianFolder
+--- PASS: TestOpenObsidianFolder (0.01s)
+=== RUN   TestFlatVaultBackupRestore
+--- PASS: TestFlatVaultBackupRestore (0.01s)
+=== RUN   TestLegacyObsidianConfigDoesNotConvert
+--- PASS: TestLegacyObsidianConfigDoesNotConvert (0.00s)
+=== RUN   TestFileInventoryAndAttachmentCollision
+--- PASS: TestFileInventoryAndAttachmentCollision (0.00s)
+=== RUN   TestCanvasExportUsesRealVaultPaths
+--- PASS: TestCanvasExportUsesRealVaultPaths (0.00s)
+=== RUN   TestRecentVaultsAndPrefs
+--- PASS: TestRecentVaultsAndPrefs (0.00s)
+=== RUN   TestVaultSetupRejectsNestedAndNonemptyStarter
+--- PASS: TestVaultSetupRejectsNestedAndNonemptyStarter (0.00s)
+=== RUN   TestVaultTargetsRejectTraversalAndSymlinks
+--- PASS: TestVaultTargetsRejectTraversalAndSymlinks (0.00s)
+=== RUN   TestBaseScope
+--- PASS: TestBaseScope (0.00s)
+=== RUN   TestAttachmentLinksNotGraphNodes
+--- PASS: TestAttachmentLinksNotGraphNodes (0.00s)
+=== RUN   TestFrontmatterTags
+--- PASS: TestFrontmatterTags (0.00s)
+=== RUN   TestVaultLifecycle
+--- PASS: TestVaultLifecycle (0.01s)
+=== RUN   TestUnsafeArchive
+--- PASS: TestUnsafeArchive (0.00s)
+=== RUN   TestNames
+--- PASS: TestNames (0.00s)
+=== RUN   TestCanvasEditRoundTrip
+--- PASS: TestCanvasEditRoundTrip (0.00s)
+=== RUN   TestCanvasRejectMalformed
+--- PASS: TestCanvasRejectMalformed (0.00s)
+=== RUN   TestCanvasUnknownFieldsPreserved
+--- PASS: TestCanvasUnknownFieldsPreserved (0.00s)
+=== RUN   TestSavedViewConflictAndCollision
+--- PASS: TestSavedViewConflictAndCollision (0.00s)
+=== RUN   TestDatabaseRowsFilterAndSort
+--- PASS: TestDatabaseRowsFilterAndSort (0.00s)
+=== RUN   TestDatabaseViewDefinition
+--- PASS: TestDatabaseViewDefinition (0.00s)
+=== RUN   TestStatusEditPreservesBodyAndProperties
+--- PASS: TestStatusEditPreservesBodyAndProperties (0.00s)
+=== RUN   TestStatusEditRejectsComplexFrontmatter
+--- PASS: TestStatusEditRejectsComplexFrontmatter (0.00s)
+=== RUN   TestDatabaseStatusRevisionAndConflict
+--- PASS: TestDatabaseStatusRevisionAndConflict (0.00s)
+=== RUN   TestNativeDatabaseFileListed
+--- PASS: TestNativeDatabaseFileListed (0.00s)
+=== RUN   TestRankedSearch
+--- PASS: TestRankedSearch (0.00s)
+=== RUN   TestRelatedNotes
+--- PASS: TestRelatedNotes (0.00s)
+=== RUN   TestPrefs
+--- PASS: TestPrefs (0.00s)
+=== RUN   TestDiskVersion
+--- PASS: TestDiskVersion (0.00s)
+PASS
+ok  	secondmemory	0.276s

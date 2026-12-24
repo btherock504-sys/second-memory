@@ -1,0 +1,1 @@
+PE32+ resource directory inspected. RT_GROUP_ICON 101 contains seven RT_ICON resources (16, 24, 32, 48, 64, 128, 256 px); each embedded image matches its ICO entry byte-for-byte. Windows rendering not tested.

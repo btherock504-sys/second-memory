@@ -1,0 +1,14 @@
+Building on Windows (Go 1.23 or compatible newer toolchain):
+  go test ./...
+  go build -trimpath -ldflags "-s -w -H=windowsgui" -o ..\SecondMemory.exe .
+
+Portable tests and a Windows cross-build on Linux/macOS:
+  go test ./...
+  GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags='-s -w -H=windowsgui' -o ../SecondMemory.exe .
+
+The Windows-only DPAPI test requires Windows. Do not interpret a Linux test run
+as validation of Windows credential encryption or native window rendering.
+
+The AMD64 Windows icon resource (brand_windows_amd64.syso) is included and is
+linked automatically. To regenerate the resource from the supplied artwork,
+run `python assets/build_icon.py` with Pillow installed before building.
