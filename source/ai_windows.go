@@ -248,6 +248,7 @@ func aiReview() {
 		return
 	}
 	var selected []Note
+	var scanSummary string
 	switch aiIndex(aScope) {
 	case 1:
 		if currentPath == "" && strings.TrimSpace(editorText()) == "" {
@@ -257,6 +258,14 @@ func aiReview() {
 		selected = []Note{{Title: text(title), Text: editorText()}}
 	case 2:
 		selected = aiRelevant(ns, q)
+	case 3:
+		hits, report, err := searchMemory(root, q, 5)
+		if err != nil {
+			aiMsg(err.Error(), 0x30)
+			return
+		}
+		selected = memoryNotes(hits)
+		scanSummary = fmt.Sprintf("Local search: %d files read; %d unsupported/oversize; %d excluded entries; %d unreadable. Limit reached: %t. %d matching excerpts.\n\n", report.Scanned, report.Skipped, report.Excluded, report.Failed, report.Limited, len(hits))
 	}
 	prompt, sources := aiPrompt(q, selected)
 	if send(aiFields[aFollow], 0xf0, 0, 0) == 1 && aiLastAnswer != "" {
@@ -264,7 +273,7 @@ func aiReview() {
 	}
 	aiPending = &aiPlan{p, prompt, q, sources}
 	endpoint, _ := aiURL(p)
-	aiText(aOutput, "REVIEW BEFORE SENDING\nSending shares this request with your provider. Charges and data-retention policies may apply.\n\nDestination: "+endpoint+"\nModel: "+p.Model+"\nOutput token limit: "+strconv.Itoa(p.Limit)+"\n\nSYSTEM INSTRUCTIONS:\n"+aiSystem+"\n\n"+prompt)
+	aiText(aOutput, "REVIEW BEFORE SENDING\n"+scanSummary+"Sending shares this request with your provider. Charges and data-retention policies may apply.\n\nDestination: "+endpoint+"\nModel: "+p.Model+"\nOutput token limit: "+strconv.Itoa(p.Limit)+"\n\nSYSTEM INSTRUCTIONS:\n"+aiSystem+"\n\n"+prompt)
 	u("EnableWindow", aiFields[aSend], 1)
 	aiText(aResponseLabel, "Review · nothing has been sent")
 	aiStatus("Read the destination and shared text above, then choose Send to provider.")
@@ -761,7 +770,7 @@ func openAI() {
 		names = append(names, p.Name)
 	}
 	aiCombo(aProvider, names, 0)
-	aiCombo(aScope, []string{"Nothing — just my question", "The current note (including unsaved text)", "Matching saved notes (up to 5)"}, 0)
+	aiCombo(aScope, []string{"Nothing — just my question", "The current note (including unsaved text)", "Matching saved notes (up to 5)", "Search vault files (up to 5 excerpts)"}, 0)
 	var e error
 	aiProfiles, e = loadAIProfiles()
 	aiLoadOK = e == nil

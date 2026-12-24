@@ -84,7 +84,7 @@ func showWorkspaceMenu() {
 	if menu == 0 {
 		return
 	}
-	appendSimpleMenu(menu, []simpleMenuItem{{idAISettings, "AI connections…", false}, {0, "", false}})
+	appendSimpleMenu(menu, []simpleMenuItem{{idBrowserMemory, "Open Browser Companion…", false}, {idStopBrowserMemory, "Stop Browser Companion", false}, {idAISettings, "AI connections…", false}, {0, "", false}})
 	appendSimpleSubmenu(menu, "Capture and review", []simpleMenuItem{{idCapture, "Quick capture…\tCtrl+Q", false}, {idCaptureTask, "Quick task…\tCtrl+Shift+Q", false}, {idInbox, "Capture inbox…", false}, {idReviewNotes, "Review unlinked notes…", false}})
 	appendSimpleSubmenu(menu, "Canvas and database", []simpleMenuItem{
 		{idNewCanvas, "New blank Canvas…", false}, {idOpenCanvas, "Open Canvas…", false}, {idCanvasExport, "Create Canvas from graph…", false}, {0, "", false}, {idDatabase, "Notes database…", false}, {idOpenDatabase, "Open saved database…", false}, {idBaseCreate, "Create Obsidian Bases starter…", false},

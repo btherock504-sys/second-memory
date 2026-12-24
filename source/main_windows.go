@@ -807,6 +807,7 @@ func openVaultChecked(s string) bool {
 		fail(e)
 		return false
 	}
+	stopBrowserMemory()
 	root = a
 	prefs.ActiveVault = a
 	prefs.RecentVaults = recentVaults(prefs.RecentVaults, a)
@@ -963,6 +964,11 @@ func handle(id, code int) {
 		return
 	}
 	switch id {
+	case idBrowserMemory:
+		openBrowserMemory()
+	case idStopBrowserMemory:
+		stopBrowserMemory()
+		stat("Browser Companion stopped")
 	case idMarkCapture:
 		markCurrentCapture()
 	case idCapture:
@@ -1435,6 +1441,7 @@ func mainProc(h uintptr, m uint32, wv, lv uintptr) uintptr {
 		}
 		return 0
 	case WM_DESTROY:
+		stopBrowserMemory()
 		u("PostQuitMessage", 0)
 		return 0
 	}
@@ -1493,7 +1500,7 @@ func main() {
 	if width <= 0 || height <= 0 {
 		width, height = scale(1250), scale(800)
 	}
-	hwnd = u("CreateWindowExW", 0, ptr(w("SecondMemoryNative")), ptr(w("Second Memory  |  Second Brain Edition 11")), 0x00CF0000|0x02000000, i(int(work.L)+max(0, (int(work.R-work.L)-width)/2)), i(int(work.T)+max(0, (int(work.B-work.T)-height)/2)), i(width), i(height), 0, 0, call(kernel, "GetModuleHandleW", 0), 0)
+	hwnd = u("CreateWindowExW", 0, ptr(w("SecondMemoryNative")), ptr(w("Second Memory  |  Second Brain Edition 12")), 0x00CF0000|0x02000000, i(int(work.L)+max(0, (int(work.R-work.L)-width)/2)), i(int(work.T)+max(0, (int(work.B-work.T)-height)/2)), i(width), i(height), 0, 0, call(kernel, "GetModuleHandleW", 0), 0)
 	if hwnd == 0 {
 		panic("Could not create main window")
 	}

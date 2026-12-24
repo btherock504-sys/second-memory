@@ -1,5 +1,3 @@
-Go toolchain: go version go1.23.2 linux/amd64
-SecondMemory.exe:             PE32+ executable for MS Windows 6.01 (GUI), x86-64, 9 sections
-/tmp/SecondMemory11Tests.exe: PE32+ executable for MS Windows 6.01 (console), x86-64, 16 sections
-
-Windows executable and Windows test executable cross-compiled successfully. Windows tests were not executed.
+go version go1.23.2 linux/amd64
+../SecondMemory.exe: PE32+ executable for MS Windows 6.01 (GUI), x86-64, 9 sections
+JavaScript syntax check passed.

@@ -1,3 +1,5 @@
+> Edition 12 adds **Search vault files (up to 5 excerpts)** and a local Browser Companion. See `BROWSER_AND_MEMORY_GUIDE.md` for updated instructions and limits. The original three sharing choices remain.
+
 > Inherited Edition 9 or earlier documentation. For Canvas and database changes in Edition 10, see `CANVAS_DATABASE_GUIDE.md`; that guide supersedes older limitations and menu labels.
 
 # AI assistant — Vault Edition 9

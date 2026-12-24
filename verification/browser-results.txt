@@ -1,0 +1,1 @@
+Headless Chromium localhost navigation blocked by administrator policy; UI workflow not verified. Local HTTP API tests passed.

@@ -1,4 +1,4 @@
-SECOND MEMORY — SECOND BRAIN EDITION 11
+SECOND MEMORY — UNIVERSAL MEMORY EDITION 12
 Windows 64-bit portable application
 
 UPGRADE
@@ -8,6 +8,11 @@ UPGRADE
    no user notes or API credentials. The logo is embedded in the executable.
 
 WHAT'S NEW
+- More → Open Browser Companion: local browser search, review/copy context for any AI website, and save AI answers into the Inbox. No extension required.
+- Ask AI → Share with AI → Search vault files: search supported notes and attachments before review/send.
+- See BROWSER_AND_MEMORY_GUIDE.md for coverage, limitations, privacy and steps.
+
+RETAINED FROM EDITION 11
 - Your supplied purple digital brain icon, embedded in the Windows executable
   at seven resolutions; app header and violet light/dark accent colors.
 - Home: Quick capture, Quick task, Inbox, Unlinked notes, Today, Graph,

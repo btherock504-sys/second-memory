@@ -25,7 +25,7 @@
 === RUN   TestDashboardColumns
 --- PASS: TestDashboardColumns (0.00s)
 === RUN   TestQuickCapturePreservesExistingNotes
---- PASS: TestQuickCapturePreservesExistingNotes (0.00s)
+--- PASS: TestQuickCapturePreservesExistingNotes (0.05s)
 === RUN   TestQuickTaskFlatVault
 --- PASS: TestQuickTaskFlatVault (0.00s)
 === RUN   TestQuickCaptureInvalidAndUnsafe
@@ -37,7 +37,7 @@
 === RUN   TestAIPassageFindsLateRelevantText
 --- PASS: TestAIPassageFindsLateRelevantText (0.00s)
 === RUN   TestCaptureReviewRoundTrip
---- PASS: TestCaptureReviewRoundTrip (0.00s)
+--- PASS: TestCaptureReviewRoundTrip (0.01s)
 === RUN   TestCollectTasks
 --- PASS: TestCollectTasks (0.00s)
 === RUN   TestToggleTask
@@ -84,6 +84,10 @@
 --- PASS: TestKnowledgeFolderRejectsSymlink (0.00s)
 === RUN   TestKnowledgeExplorerHierarchyAndSearch
 --- PASS: TestKnowledgeExplorerHierarchyAndSearch (0.00s)
+=== RUN   TestBrowserMemorySession
+--- PASS: TestBrowserMemorySession (0.01s)
+=== RUN   TestMemorySearchWholeVault
+--- PASS: TestMemorySearchWholeVault (0.00s)
 === RUN   TestSimpleDefaultPreferences
 --- PASS: TestSimpleDefaultPreferences (0.00s)
 === RUN   TestSimpleMigrationPreservesExistingSettings
@@ -107,7 +111,7 @@
 === RUN   TestOpenObsidianFolder
 --- PASS: TestOpenObsidianFolder (0.01s)
 === RUN   TestFlatVaultBackupRestore
---- PASS: TestFlatVaultBackupRestore (0.01s)
+--- PASS: TestFlatVaultBackupRestore (0.00s)
 === RUN   TestLegacyObsidianConfigDoesNotConvert
 --- PASS: TestLegacyObsidianConfigDoesNotConvert (0.00s)
 === RUN   TestFileInventoryAndAttachmentCollision
@@ -119,7 +123,7 @@
 === RUN   TestVaultSetupRejectsNestedAndNonemptyStarter
 --- PASS: TestVaultSetupRejectsNestedAndNonemptyStarter (0.00s)
 === RUN   TestVaultTargetsRejectTraversalAndSymlinks
---- PASS: TestVaultTargetsRejectTraversalAndSymlinks (0.00s)
+--- PASS: TestVaultTargetsRejectTraversalAndSymlinks (0.01s)
 === RUN   TestBaseScope
 --- PASS: TestBaseScope (0.00s)
 === RUN   TestAttachmentLinksNotGraphNodes
@@ -127,7 +131,7 @@
 === RUN   TestFrontmatterTags
 --- PASS: TestFrontmatterTags (0.00s)
 === RUN   TestVaultLifecycle
---- PASS: TestVaultLifecycle (0.01s)
+--- PASS: TestVaultLifecycle (0.03s)
 === RUN   TestUnsafeArchive
 --- PASS: TestUnsafeArchive (0.00s)
 === RUN   TestNames
@@ -139,7 +143,7 @@
 === RUN   TestCanvasUnknownFieldsPreserved
 --- PASS: TestCanvasUnknownFieldsPreserved (0.00s)
 === RUN   TestSavedViewConflictAndCollision
---- PASS: TestSavedViewConflictAndCollision (0.00s)
+--- PASS: TestSavedViewConflictAndCollision (0.01s)
 === RUN   TestDatabaseRowsFilterAndSort
 --- PASS: TestDatabaseRowsFilterAndSort (0.00s)
 === RUN   TestDatabaseViewDefinition
@@ -149,7 +153,7 @@
 === RUN   TestStatusEditRejectsComplexFrontmatter
 --- PASS: TestStatusEditRejectsComplexFrontmatter (0.00s)
 === RUN   TestDatabaseStatusRevisionAndConflict
---- PASS: TestDatabaseStatusRevisionAndConflict (0.00s)
+--- PASS: TestDatabaseStatusRevisionAndConflict (0.01s)
 === RUN   TestNativeDatabaseFileListed
 --- PASS: TestNativeDatabaseFileListed (0.00s)
 === RUN   TestRankedSearch
@@ -161,4 +165,4 @@
 === RUN   TestDiskVersion
 --- PASS: TestDiskVersion (0.00s)
 PASS
-ok  	secondmemory	0.276s
+ok  	secondmemory	0.385s
